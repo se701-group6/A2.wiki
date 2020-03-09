@@ -16,7 +16,7 @@
 
 | _Product team_ |
 |----------------|
-|Daria (need github username)|
+|dder725|
 |michellemtan|
 |SamNeale|
 |SeanSpires|
