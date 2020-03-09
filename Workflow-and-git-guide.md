@@ -33,7 +33,7 @@ You are now good to start working on stuff! [Here is a simple guide to git if yo
 
 8. Have another team member merge the PR when it is ready. You must have at least 2 other team members approve your PR to have it merged.
 
-A nice way to get your changes after they are merged is to [sync your master](https://github.com/SOFTENG701G1/A1/wiki/Workflow-and-git-guide#useful-git-things) with upstream again.
+A nice way to get your changes after they are merged is to [sync your master](#useful-git-things) with upstream again.
 To do this, checkout your master branch and use `git pull upstream`
 
 ## Raising a new issue
@@ -47,20 +47,32 @@ Issues should be tagged `documentation`, `front-end`, `back-end`, `bug`, `featur
 
 ## Useful git things
 
+### Updating your local copy
+
 * Update your local fork with the main code often (and rebase). You can sync your branch with the upstream by:
     1. checking out to master using `git checkout master`
-    2. get the latest changes with `git fetch`
+    2. get the latest changes with `git fetch upstream`
     3. apply the changes with `git merge upstream/master`
 
-   (NOTE: someone confirm this works, I think it's right but haven't done it myself yet).
+   ~~(NOTE: someone confirm this works, I think it's right but haven't done it myself yet).~~ Yep, it's correct :)
+
+* If you have a branch that you originally branched off master and you want to get changes that people have merged into master, run `git rebase master`. Be aware that if other people have branched off your branch, they will have to rebase onto your new HEAD (instructions below, in [Advanced Rebasing](#advanced-rebasing)).
+
+### Advanced Rebasing
 
 * An interactive rebase is very useful to clean up your code before pushing if you have bad commit messages or want to squash commits. Use `git rebase -i HEAD~<number-of-commits>`. For example, if I wanted to squash the last 2 commits I would use `git rebase -i HEAD~2`. Then you can follow the commands that appear on the terminal (feel free to ask for help if you get lost rebasing or Google can help).
 
+### Stashing
+
 * If you want to save your work in progress, you can either use `git stash` or put it onto a local branch `git checkout -b wip/temp-branch`.
+
+### Inspecting your repo
 
 * `git status` is extremely useful.
   
-* `git diff` is pretty useful.
+* `git diff` is pretty useful. It can tell you the differences between commits, specific files on commits, or branch heads.
+
+### Tips
 
 * Don't ever rebase and push if someone else could be working on the code. It is *probably* ok to rebase and push to your fork before you open a PR but better to avoid this to be safe.
 
