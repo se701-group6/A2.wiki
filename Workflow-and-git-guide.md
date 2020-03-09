@@ -57,7 +57,7 @@ Issues should be tagged `documentation`, `front-end`, `back-end`, `bug`, `featur
 
 * `git status` is extremely useful.
   
-* `git diff` isn't mentioned in the workflow and is pretty useful.
+* `git diff` is pretty useful.
 
 * Don't ever rebase and push if someone else could be working on the code. It is *probably* ok to rebase and push to your fork before you open a PR but better to avoid this to be safe.
 
