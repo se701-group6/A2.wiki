@@ -1,6 +1,6 @@
-## Workflow and git help
+# Workflow and git guide
 
-### Set up
+## Set up
 1. Fork the repo to your own GitHub account.
 2. Clone it onto your local working environment.
     ```
@@ -12,9 +12,9 @@
     ```
 4. You can use `git remote -v` to check the upstream has been added.
 
-You are now good to start working on stuff!
+You are now good to start working on stuff! [Here is a simple guide to git if you have not used it before](https://rogerdudler.github.io/git-guide/).
 
-### Working on a issue
+## Working on a issue
 1. Make a branch on your local repo, for example:
     ```
     git checkout -b <name-of-branch>
@@ -23,11 +23,11 @@ You are now good to start working on stuff!
 
 2. Work on the feature on your branch, making commits (with `git add` and `git commit`) as needed. You can use `git branch` to list all branches and `git checkout <branch-name>` to navigate between branches.
 
-3. You can update your fork's `master` branch to get changes from the main repository using `git fetch`, checkout to master and then use `git merge` (NOTE: someone confirm this works, I think it's right but haven't done it myself yet).
+3. Update your fork's `master` branch regularly. To do this see: [Useful git things](#useful-git-things) below.
 
 4. When you are ready to merge your code into master, rebase your branch ontop of the most recent version of master. To do this, make sure your master is up to date. Then `git checkout` to your branch and use `git rebase master`.
 
-5. Test your branch works as expected and it builds/all tests pass. Push your changes up to your fork with `git push`. 
+5. Test your branch works as expected and it builds/all tests pass. Push your changes up to your fork with `git push`. If it's the first time pushing you need to set the remote branch but `git` should tell you the command to do it.
 
 6. Open a pull request on GitHub from your branch to the `master` branch of `SOFTENG701/A1`. Make sure to put "fix #123" or "closes #123" in the description or a commit message so it automatically links and closes the issue.
 
@@ -35,13 +35,37 @@ You are now good to start working on stuff!
 
 8. Have another team member merge the PR when it is ready. You must have at least 2 other team members approve your PR to have it merged.
 
-### Raising a new issue
+A nice way to get your changes after they are merged is to then sync your master with upstream again.
+
+## Raising a new issue
 If you have identified a new feature or bug to add, discuss it with someone else first to confirm before logging it. Also let the managers know so they can assign it.
 
 Make sure to follow the issue templates and include all required information.
 
 Issues should be tagged `documentation`, `front-end`, `back-end`, `bug`, `feature` as appropriate [to be confirmed once we sort out a labelling system].
 
-### Other useful git things
+## Useful git things
+
+* Update your local fork with the main code often (and rebase). You can sync your branch with the upstream by:
+    1. checking out to master using `git checkout master`
+    2. get the latest changes with `git fetch`
+    3. apply the changes with `git merge upstream/master`
+
+   (NOTE: someone confirm this works, I think it's right but haven't done it myself yet).
+
 * An interactive rebase is very useful to clean up your code before pushing if you have bad commit messages or want to squash commits. Use `git rebase -i HEAD~<number-of-commits>`. For example, if I wanted to squash the last 2 commits I would use `git rebase -i HEAD~2`. Then you can follow the commands that appear on the terminal (feel free to ask for help if you get lost rebasing or Google can help).
-* Don't ever rebase and push if the code has already been pushed before!
+
+* If you want to save your work in progress, you can either use `git stash` or put it onto a local branch `git checkout -b wip/temp-branch`.
+
+* `git status` is extremely useful.
+  
+* `git diff` isn't mentioned in the workflow and is pretty useful.
+
+* Don't ever rebase and push if someone else could be working on the code. It is *probably* ok to rebase and push to your fork before you open a PR but better to avoid this to be safe.
+
+* If you ever want to work on the wiki locally or add images to it, you can pull down the wiki as a git repo. Just add `.wiki.git` to end of the repo name like:
+    ```
+    git clone https://github.com/SOFTENG701G1/A1.wiki.git
+    ```
+
+* [Here is a simple guide to git if you have not used it before](https://rogerdudler.github.io/git-guide/).
