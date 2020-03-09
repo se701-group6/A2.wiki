@@ -53,6 +53,7 @@ Issues should be tagged `documentation`, `front-end`, `back-end`, `bug`, `featur
     1. checking out to master using `git checkout master`
     2. get the latest changes with `git fetch upstream`
     3. apply the changes with `git merge upstream/master`
+As a shortcut, you can do `git pull upstream master`
 
    ~~(NOTE: someone confirm this works, I think it's right but haven't done it myself yet).~~ Yep, it's correct :)
 
@@ -61,6 +62,8 @@ Issues should be tagged `documentation`, `front-end`, `back-end`, `bug`, `featur
 ### Advanced Rebasing
 
 * An interactive rebase is very useful to clean up your code before pushing if you have bad commit messages or want to squash commits. Use `git rebase -i HEAD~<number-of-commits>`. For example, if I wanted to squash the last 2 commits I would use `git rebase -i HEAD~2`. Then you can follow the commands that appear on the terminal (feel free to ask for help if you get lost rebasing or Google can help).
+
+* More to come...
 
 ### Stashing
 
