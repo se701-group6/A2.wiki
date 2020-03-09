@@ -2,7 +2,7 @@
 1. Fork the repo to your own GitHub account.
 2. Clone it onto your local working environment.
     ```
-    git clone https://github.com/[Your GitHub Username]]/A1.git
+    git clone https://github.com/[Your GitHub Username]/A1.git
     ```
 3. Set the repo to track upstream to the main repo.
     ```
