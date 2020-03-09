@@ -34,6 +34,7 @@ You are now good to start working on stuff! [Here is a simple guide to git if yo
 8. Have another team member merge the PR when it is ready. You must have at least 2 other team members approve your PR to have it merged.
 
 A nice way to get your changes after they are merged is to sync your master with upstream again.
+To do this, checkout your master branch and use `git pull upstream`
 
 ## Raising a new issue
 If you have identified a new feature or bug to add, discuss it with someone else first to confirm before logging it. Also let the managers know so they can approve/assign it.
