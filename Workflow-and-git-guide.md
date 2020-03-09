@@ -1,5 +1,3 @@
-# Workflow and git guide
-
 ## Set up
 1. Fork the repo to your own GitHub account.
 2. Clone it onto your local working environment.
