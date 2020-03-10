@@ -33,6 +33,8 @@ You are now good to start working on stuff! [Here is a simple guide to git if yo
 
 8. Have another team member merge the PR when it is ready. You must have at least 2 other team members approve your PR to have it merged.
 
+To raise a new issue see [Issue Raising](https://github.com/SOFTENG701G1/A1/wiki/Issue-Raising)
+
 A nice way to get your changes after they are merged is to [sync your master](#useful-git-things) with upstream again.
 To do this, checkout your master branch and use `git pull upstream`
 
