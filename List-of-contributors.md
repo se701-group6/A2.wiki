@@ -1,35 +1,40 @@
-| _Backend team_|
-|-----------------|
-|DevashishDhyani|
-|Iain (need github username)|
-|lken274|
-|tant836|
-|liappi|
+## Backend team
+|_Contributor_| _Github username_|
+|------------|-------|
+|Devashish Dhyani|DevashishDhyani|
+|Iain Campbell|Iain (need github username)|
+|Logan Kenwright|lken274|
+|Tomas Antunes|tant836|
+|Vilia Li|liappi|
 
-| _Frontend team_ |
-|-----------------|
-|babe269|
-|Jake (need github username)|
-|Ryan (need github username)|
-|vee-christella|
-|Williamixu|
+## Frontend team
+|_Contributor_| _Github username_|
+|------------|-------|
+|Binu Abeysinghe|babe269|
+|Jake Good|Jake (need github username)|
+|Ryan Lim|Ryan (need github username)|
+|Vanessa Ciputra|vee-christella|
+|William Li|Williamixu|
 
-| _Product team_ |
-|----------------|
-|dder725|
-|michellemtan|
-|SamNeale|
-|SeanSpires|
+## Product team
+|_Contributor_| _Github username_|
+|------------|-------|
+|Daria Derecha|dder725|
+|Michelle Tan|michellemtan|
+|Sam Neale|SamNeale|
+|Sean Spires|SeanSpires|
 
-| _Github Manager_ |
-|------------------|
-|margeobur|
+## Github Manager
+|_Contributor_| _Github username_|
+|------------|-------|
+|Marc Burgess|margeobur|
 
-| _Quality Assurance team_ |
-|---------------------|
-|misl000|
-|Curtiss02|
-|jwar663|
-|rfro377|
-|skmu104|
+## Quality Assurance team
+|_Contributor_| _Github username_|
+|------------|-------|
+|Muhammad Azizul Islam|misl000|
+|Curtiss Rollinson|Curtiss02|
+|Jaedyn Ward|jwar663|
+|Riley Fromont|rfro377|
+|Suraj Kumar|skmu104|
 
