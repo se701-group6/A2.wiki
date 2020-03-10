@@ -1,6 +1,6 @@
 If you have identified a new feature or bug to add, discuss it with someone else first to confirm before logging it. Also let the managers know so they can approve/assign it.
 
-[to be confirmed] some way of approving issues...
+Managers will approve issues with a "Thumbs up" emoji
 
 Make sure to follow the issue templates and include all required information.
 
