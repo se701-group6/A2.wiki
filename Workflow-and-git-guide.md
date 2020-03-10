@@ -36,14 +36,6 @@ You are now good to start working on stuff! [Here is a simple guide to git if yo
 A nice way to get your changes after they are merged is to [sync your master](#useful-git-things) with upstream again.
 To do this, checkout your master branch and use `git pull upstream`
 
-## Raising a new issue
-If you have identified a new feature or bug to add, discuss it with someone else first to confirm before logging it. Also let the managers know so they can approve/assign it.
-
-[to be confirmed] some way of approving issues...
-
-Make sure to follow the issue templates and include all required information.
-
-Issues should be tagged `documentation`, `front-end`, `back-end`, `bug`, `feature` as appropriate [to be confirmed once we sort out a labelling system].
 
 ## Useful git things
 
