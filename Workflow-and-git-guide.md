@@ -31,7 +31,7 @@ You are now good to start working on stuff! [Here is a simple guide to git if yo
 
 7. Get at least 2 people to do a code review. Any fixes you push up from your local branch should be added to the PR.
 
-8. Have another team member merge the PR when it is ready. You must have at least 2 other team members approve your PR to have it merged.
+8. Have another team member merge the PR when it is ready. You must have at least 2 other team members approve your PR to have it merged. Also note you can annotate the PR.
 
 To raise a new issue see [Issue Raising](https://github.com/SOFTENG701G1/A1/wiki/Issue-Raising)
 
