@@ -1,4 +1,4 @@
-Welcome to the A1 wiki!
+Welcome to the (insert app name here) wiki!
 
 ## Useful Links
 * [Bug Reporting](https://github.com/SOFTENG701G1/A1/wiki/Bug-Reporting)
