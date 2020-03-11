@@ -1,3 +1,14 @@
+## Contents
+
+[Set up](#set-up): Initial steps to get you started on contributing <br>
+[Working on an issue](#working-on-an-issue): What to do <br>
+[Useful git things](#useful-git-things): Various helpful commands for git <br>
+&nbsp;&nbsp;[Updating your local copy](#updating-your-local-copy): How to get changes from the main repo <br>
+&nbsp;&nbsp;[Advanced Rebasing](#advanced-rebasing): Other things you can do with rebasing <br>
+&nbsp;&nbsp;[Stashing](#stashing): Saving your work temporarily <br>
+&nbsp;&nbsp;[Inspecting your repo](#inspecting-your-repo): Helpful commands for looking at history / changes <br>
+&nbsp;&nbsp;[Tips](#tips) <br>
+
 ## Set up
 1. Fork the repo to your own GitHub account.
 2. Clone it onto your local working environment.
@@ -12,7 +23,7 @@
 
 You are now good to start working on stuff! [Here is a simple guide to git if you have not used it before](https://rogerdudler.github.io/git-guide/).
 
-## Working on a issue
+## Working on an issue
 1. Make a branch on your local repo, for example:
     ```
     git checkout -b <name-of-branch>
@@ -49,7 +60,7 @@ To do this, checkout your master branch and use `git pull upstream`
     3. apply the changes with `git merge upstream/master`
 As a shortcut, you can do `git pull upstream master`
 
-You will have to `git push` for your fork on GitHub to be up to date.
+   ~~(NOTE: someone confirm this works, I think it's right but haven't done it myself yet).~~ Yep, it's correct :)
 
 * If you have a branch that you originally branched off master and you want to get changes that people have merged into master, run `git rebase master`. Be aware that if other people have branched off your branch, they will have to rebase onto your new HEAD (instructions below, in [Advanced Rebasing](#advanced-rebasing)).
 
@@ -57,17 +68,21 @@ You will have to `git push` for your fork on GitHub to be up to date.
 
 * An interactive rebase is very useful to clean up your code before pushing if you have bad commit messages or want to squash commits. Use `git rebase -i HEAD~<number-of-commits>`. For example, if I wanted to squash the last 2 commits I would use `git rebase -i HEAD~2`. Then you can follow the commands that appear on the terminal (feel free to ask for help if you get lost rebasing or Google can help).
 
-* More to come...
+* If you've got commits that you want to throw away, or you've based your branch off somewhere other than master, you'll need to use rebase with the --onto option. First, make sure you're checked-out onto the branch you want to rebase. The form is `git rebase --onto <newbase> <oldbase>`. Newbase is wherever you want the new base to be (duh). This could be any commit or branch, but most likely you'll want it to be master.
 
 ### Stashing
 
 * If you want to save your work in progress, you can either use `git stash` or put it onto a local branch `git checkout -b wip/temp-branch`.
+* Get your stashed work back with `git stash pop`.
 
 ### Inspecting your repo
 
 * `git status` is extremely useful.
   
 * `git diff` is pretty useful. It can tell you the differences between commits, specific files on commits, or branch heads.
+  * `git diff <filepath>` tells you what changes you've made to a file that you haven't yet added
+  * `git diff <commit1> <commit2>` tells you what the differences are between commit1 and commit2, in terms of what changes you'd have to make to get from commit1 to commit2. For example, `git diff HEAD~1 HEAD` tells you the changes that were made by the commit before the most recent (HEAD is the most recent, HEAD~1 is the one before).
+  * `git diff <branch1> <branch2>` compares branches the same way as commits (branches are just labels for commits anyway).
 
 ### Tips
 
