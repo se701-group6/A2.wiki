@@ -49,7 +49,7 @@ To do this, checkout your master branch and use `git pull upstream`
     3. apply the changes with `git merge upstream/master`
 As a shortcut, you can do `git pull upstream master`
 
-   ~~(NOTE: someone confirm this works, I think it's right but haven't done it myself yet).~~ Yep, it's correct :)
+You will have to `git push` this so your fork on GitHub is up to date.
 
 * If you have a branch that you originally branched off master and you want to get changes that people have merged into master, run `git rebase master`. Be aware that if other people have branched off your branch, they will have to rebase onto your new HEAD (instructions below, in [Advanced Rebasing](#advanced-rebasing)).
 
