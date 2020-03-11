@@ -80,11 +80,12 @@ Check out the --onto section of [the git help file on rebasing](https://git-scm.
 ### Inspecting your repo
 
 * `git status` is extremely useful.
-  
 * `git diff` is pretty useful. It can tell you the differences between commits, specific files on commits, or branch heads.
   * `git diff <filepath>` tells you what changes you've made to a file that you haven't yet added
   * `git diff <commit1> <commit2>` tells you what the differences are between commit1 and commit2, in terms of what changes you'd have to make to get from commit1 to commit2. For example, `git diff HEAD~1 HEAD` tells you the changes that were made by the commit before the most recent (HEAD is the most recent, HEAD~1 is the one before).
   * `git diff <branch1> <branch2>` compares branches the same way as commits (branches are just labels for commits anyway).
+* `git log` shows you the commit history of your current branch (which will trace back to and include master). <br>
+It can be a little confusing if you've merged anything in. To get a visualisation of your commit history, try out `git log --graph --oneline`. If you want to see all your branches, add the `--all` option.
 
 ### Tips
 
