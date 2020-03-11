@@ -2,7 +2,7 @@
 |_Contributor_| _Github username_|
 |------------|-------|
 |Devashish Dhyani|DevashishDhyani|
-|Iain Campbell|Iain (need github username)|
+|Iain Campbell|icam308|
 |Logan Kenwright|lken274|
 |Tomas Antunes|tant836|
 |Vilia Li|liappi|
@@ -11,8 +11,8 @@
 |_Contributor_| _Github username_|
 |------------|-------|
 |Binu Abeysinghe|babe269|
-|Jake Good|Jake (need github username)|
-|Ryan Lim|Ryan (need github username)|
+|Jake Good|jake-good|
+|Ryan Lim|pabloSushibar|
 |Vanessa Ciputra|vee-christella|
 |William Li|Williamixu|
 
