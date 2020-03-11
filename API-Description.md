@@ -5,6 +5,21 @@ The backend server is hosted from a CherryPy server. Both webpages and API reque
 All API calls are POST requests. Both send and return parameters are contained in the payload body in JSON format. 
 Bill refers to an entire payment split between many people, whereas payment refers to an individual payment from one person as part of the bill.
 
+## Example js API invocation:
+```var xhttp = new XMLHttpRequest();   // new HttpRequest instance 
+var theUrl = "/api/some_api";
+xhttp.open("POST", theUrl, true);
+xhttp.setRequestHeader("Content-Type", "application/json;charset=UTF-8");
+xhttp.onreadystatechange = function() { //return callback       
+  if(xhttp.readyState === 4 && xhttp.status === 200)
+  {
+     let response = JSON.parse(xhttp.responseText);
+     let some_data = response.some_data;
+  }
+}
+xhttp.send(JSON.stringify({ "email": "hello@user.com", "response": { "name": "Tester" } })); 
+```
+## Endpoints:
 ### **/api/account/register:**
 
 **Purpose:** Sends a request for a new account to be created
