@@ -8,3 +8,4 @@ Welcome to the SPLiT wiki!
 * [Meeting minutes](https://github.com/SOFTENG701G1/A1/wiki/Meeting-Minutes)
 * [Mockups](https://github.com/SOFTENG701G1/A1/wiki/Mockups)
 * [Workflow and git guide](https://github.com/SOFTENG701G1/A1/wiki/Workflow-and-git-guide)
+* [Testing](https://github.com/SOFTENG701G1/A1/wiki/Testing)
