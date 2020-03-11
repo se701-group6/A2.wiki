@@ -1,13 +1,13 @@
 ## Contents
 
-[Set up](#set-up): Initial steps to get you started on contributing <br>
-[Working on an issue](#working-on-an-issue): What to do <br>
-[Useful git things](#useful-git-things): Various helpful commands for git <br>
-&nbsp;&nbsp;[Updating your local copy](#updating-your-local-copy): How to get changes from the main repo <br>
-&nbsp;&nbsp;[Advanced Rebasing](#advanced-rebasing): Other things you can do with rebasing <br>
-&nbsp;&nbsp;[Stashing](#stashing): Saving your work temporarily <br>
-&nbsp;&nbsp;[Inspecting your repo](#inspecting-your-repo): Helpful commands for looking at history / changes <br>
-&nbsp;&nbsp;[Tips](#tips) <br>
+* [Set up](#set-up): Initial steps to get you started on contributing <br>
+* [Working on an issue](#working-on-an-issue): What to do <br>
+* [Useful git things](#useful-git-things): Various helpful commands for git <br>
+    * [Updating your local copy](#updating-your-local-copy): How to get changes from the main repo <br>
+    * [Advanced Rebasing](#advanced-rebasing): Other things you can do with rebasing <br>
+    * [Stashing](#stashing): Saving your work temporarily <br>
+    * [Inspecting your repo](#inspecting-your-repo): Helpful commands for looking at history / changes <br>
+    * [Tips](#tips) <br>
 
 ## Set up
 1. Fork the repo to your own GitHub account.
