@@ -69,7 +69,7 @@ As a shortcut, you can do `git pull upstream master`
 * An interactive rebase is very useful to clean up your code before pushing if you have bad commit messages or want to squash commits. Use `git rebase -i HEAD~<number-of-commits>`. For example, if I wanted to squash the last 2 commits I would use `git rebase -i HEAD~2`. Then you can follow the commands that appear on the terminal (feel free to ask for help if you get lost rebasing or Google can help).
 
 * If you've got commits that you want to throw away, or you've based your branch off somewhere other than master, you'll need to use rebase with the --onto option. <br> 
-First, make sure you're checked-out onto the branch you want to rebase. The form is `git rebase --onto <newbase> <oldbase>`. Newbase is wherever you want the new base to be (duh). This could be any commit or branch, but most likely you'll want it to be master. Oldbase tells git where you based your branch off of originally, or alternatively where you want to start discarding. <br>
+First, make sure you're checked-out the branch you want to rebase. The form is `git rebase --onto <newbase> <oldbase>`. Newbase is wherever you want the new base to be (duh). This could be any commit or branch, but most likely you'll want it to be master. Oldbase tells git where you based your branch off of originally, or alternatively where you want to start discarding. <br>
 Check out the --onto section of [the git help file on rebasing](https://git-scm.com/docs/git-rebase) for a simple example (scroll down to where you see the graphs)
 
 ### Stashing
