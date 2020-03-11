@@ -62,13 +62,15 @@ As a shortcut, you can do `git pull upstream master`
 
    ~~(NOTE: someone confirm this works, I think it's right but haven't done it myself yet).~~ Yep, it's correct :)
 
-* If you have a branch that you originally branched off master and you want to get changes that people have merged into master, run `git rebase master`. Be aware that if other people have branched off your branch, they will have to rebase onto your new HEAD (instructions below, in [Advanced Rebasing](#advanced-rebasing)).
+* If you have a branch that you originally branched off master and you want to get changes that people have merged into master, run `git rebase master`. Be aware that if other people have based off your branch, this will cause problems and generally isn't recommended (but there are ways to handle it safely).
 
 ### Advanced Rebasing
 
 * An interactive rebase is very useful to clean up your code before pushing if you have bad commit messages or want to squash commits. Use `git rebase -i HEAD~<number-of-commits>`. For example, if I wanted to squash the last 2 commits I would use `git rebase -i HEAD~2`. Then you can follow the commands that appear on the terminal (feel free to ask for help if you get lost rebasing or Google can help).
 
-* If you've got commits that you want to throw away, or you've based your branch off somewhere other than master, you'll need to use rebase with the --onto option. First, make sure you're checked-out onto the branch you want to rebase. The form is `git rebase --onto <newbase> <oldbase>`. Newbase is wherever you want the new base to be (duh). This could be any commit or branch, but most likely you'll want it to be master.
+* If you've got commits that you want to throw away, or you've based your branch off somewhere other than master, you'll need to use rebase with the --onto option. <br> 
+First, make sure you're checked-out onto the branch you want to rebase. The form is `git rebase --onto <newbase> <oldbase>`. Newbase is wherever you want the new base to be (duh). This could be any commit or branch, but most likely you'll want it to be master. Oldbase tells git where you based your branch off of originally, or alternatively where you want to start discarding. <br>
+Check out the --onto section of [the git help file on rebasing](https://git-scm.com/docs/git-rebase) for a simple example (scroll down to where you see the graphs)
 
 ### Stashing
 
