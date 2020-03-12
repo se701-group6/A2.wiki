@@ -1,0 +1,15 @@
+# Full Team
+| **_Date_** | **_Agenda_** | **_Discussion_** |**_Actions_** |
+|--------|----------|-----------|------|
+|**06/03/2020**| - Identifying project overview <br>- Concept planning <br>- Work Delegation | **Ideas:** <br>-Money Splitter <br> -Budgeting app <br> -Broaden to travel app with photos and documenting <br> -Flextagram → linking things in the photo to stores to purchase |- Money splitter application chosen <br> -Team roles decided based on overall interests <br> - initial Use cases|
+|**09/03/2020**| - Initial issues <br> - Technical stack <br>| | - Cherrpy backend chosen<br> - React frontend <br> - team leads chosen amongst teams<br> - Tasks set for documentation staff and product team|
+
+
+# Backend
+
+# Frontend
+
+# Product
+| **_Date_** | **_Agenda_** | **_Discussion_** |**_Actions_** |
+|--------|----------|-----------|------|
+|**10/03/2020** | - Basic design and feature descriptions | - How many transactions initially? <br> - Transactions chained into groups <br> - Should the user be able to view all transactions <br> - Security of app | - Main point of focus is currently a single transaction <br> - Hashing credentials in frontend before sending to backend <br> - Each account should have username, nickname, list of transactions and password <br> -Issues approved by a thumbs up emoji <br> |
