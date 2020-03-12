@@ -1,1 +1,0 @@
-Procedure to follow when reporting bugs..
