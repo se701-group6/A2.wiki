@@ -15,6 +15,7 @@
 |Ryan Lim|pabloSushibar|
 |Vanessa Ciputra|vee-christella|
 |William Li|Williamixu|
+|Thomas Greenop|tgre605|
 
 ## Product team
 |_Contributor_| _Github username_|
