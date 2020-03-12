@@ -1,0 +1,7 @@
+## [Endpoints](https://github.com/SOFTENG701G1/A1/wiki/API-Description#endpoints) 
+* [account/register](https://github.com/SOFTENG701G1/A1/wiki/API-Description#apiaccountregister)
+* [account/login](https://github.com/SOFTENG701G1/A1/wiki/API-Description#apiaccountlogin)
+* [bill_data/list_bills](https://github.com/SOFTENG701G1/A1/wiki/API-Description#apibill_datalist_bills)
+* [bill_data/get_bill](https://github.com/SOFTENG701G1/A1/wiki/API-Description#apibill_dataget_bill)
+* [bill_exec/create_bill](https://github.com/SOFTENG701G1/A1/wiki/API-Description#apibill_execcreate_bill)
+* [bill_exec/make_payment](https://github.com/SOFTENG701G1/A1/wiki/API-Description#apibill_execmake_payment)
