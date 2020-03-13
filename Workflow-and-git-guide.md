@@ -24,17 +24,13 @@
 You are now good to start working on stuff! [Here is a simple guide to git if you have not used it before](https://rogerdudler.github.io/git-guide/).
 
 ## Working on an issue
-1. Make a branch on your local repo, for example:
-    ```
-    git checkout -b <name-of-branch>
-    ```
-    I recommend prefixing your branches and naming them like `feature/split-bills-evenly` or `bug/not-able-to-press-button`.
+1. Make a branch on your local repo using `git checkout -b <name-of-branch>`. Prefix the name of your branch with `feature`, `bug`, `docs`, for example like `feature/split-bills-evenly` or `bug/not-able-to-press-button`.
 
 2. Work on the feature on your branch, making commits (with `git add` and `git commit`) as needed. You can use `git branch` to list all branches and `git checkout <branch-name>` to navigate between branches. You can `git push` your branch periodically and the commits will appear on your fork.
 
-3. Update your fork's `master` branch regularly. See: [Updating your fork](#updating-your-local-copy) below.
+3. Update your fork's `master` branch regularly. See: [Updating your fork](#updating-your-local-copy).
 
-4. When you are ready to merge your code into master, rebase your branch on top of the most recent version of master so your commits are on top of the most recent version of the code. See: [Updating your fork](#updating-your-local-copy) below.
+4. When you are ready to merge your code into master, rebase your branch on top of the most recent version of master so your commits are on top of the most recent version of the code. See: [Updating your fork](#updating-your-local-copy).
 
 5. Test your branch works as expected and it builds/all tests pass. Push your changes up to your fork with `git push`. If it's the first time pushing you need to set the remote branch but `git` should tell you the command to do it.
 
