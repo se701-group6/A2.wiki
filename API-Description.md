@@ -5,6 +5,12 @@ The backend server is hosted from a CherryPy server. Both webpages and API reque
 All API calls are POST requests. Both send and return parameters are contained in the payload body in JSON format. 
 Bill refers to an entire payment split between many people, whereas payment refers to an individual payment from one person as part of the bill.
 
+For API development and testing, a collection of requests for Postman is available below.
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/4f3b814e50a9969156f1)
+
+For more information on what Postman is and how to use it, click [here](https://www.postman.com/).
+
 ## Example js API invocation:
 ```var xhttp = new XMLHttpRequest();   // new HttpRequest instance 
 var theUrl = "/api/some_api";
