@@ -34,7 +34,7 @@ You are now good to start working on stuff! [Here is a simple guide to git if yo
 
 3. Update your fork's `master` branch regularly. See: [Updating your fork](#updating-your-fork) below.
 
-4. When you are ready to merge your code into master, rebase your branch on top of the most recent version of master. To do this, make sure your master is up to date. Then `git checkout` to your branch and use `git rebase master`.
+4. When you are ready to merge your code into master, rebase your branch on top of the most recent version of master so your commits are on top of the most recent version of the code. See: [Updating your fork](#updating-your-fork) below.
 
 5. Test your branch works as expected and it builds/all tests pass. Push your changes up to your fork with `git push`. If it's the first time pushing you need to set the remote branch but `git` should tell you the command to do it.
 
@@ -58,14 +58,22 @@ Having set up your repo, made some commits and pushed your branch to your own fo
 
 
 
-* Update your local fork with the main code often. You can sync your branch with the upstream by:
+* Update your local fork with the main code often. You can sync your `master` with the upstream by:
     1. checking out to master using `git checkout master`
     2. get the latest changes with `git fetch upstream`
     3. apply the changes with `git merge upstream/master`
 
 As a shortcut, you can do `git pull upstream master`
 
-* If you have a branch that you originally branched off master and you want to get changes that people have merged into master, run `git rebase master`. Be aware that if other people have based off your branch, this will cause problems and generally isn't recommended (but there are ways to handle it safely).
+To update your branch so your commits are now on top of the latest master do
+```
+# go to your branch
+git checkout <branch-name>
+
+# get changes from master onto branch
+git rebase master
+```
+Be aware that if other people have also worked from your branch, this will cause problems and generally isn't recommended (but there are ways to handle it safely).
 
 ### Advanced Rebasing
 
