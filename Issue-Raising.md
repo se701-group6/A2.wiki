@@ -10,5 +10,14 @@ Make sure to follow the issue templates and include all required information.
 Managers will approve issues by placing the `approved` tag on them.
 
 ## Labels
-Issues should be labelled as appropriate. The labels we use are:
-[short list of labels we are using and what they mean]
+Issues should be labelled as appropriate.  
+   
+The labels we use are:
+    
+approved - Issue has been approved by Project Manager.  
+back-end - Issue related to back-end development.  
+ci-cd - Issues related to integration and delivery.  
+design - Issue relates to design aspects.  
+documentation - Improvements or additions to documentation.  
+enhancement - New feature or request.  
+front-end - Issues related to front-end development.  
