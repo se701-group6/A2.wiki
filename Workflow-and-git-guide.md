@@ -30,11 +30,11 @@ You are now good to start working on stuff! [Here is a simple guide to git if yo
     ```
     I recommend prefixing your branches and naming them like `feature/split-bills-evenly` or `bug/not-able-to-press-button`.
 
-2. Work on the feature on your branch, making commits (with `git add` and `git commit`) as needed. You can use `git branch` to list all branches and `git checkout <branch-name>` to navigate between branches.
+2. Work on the feature on your branch, making commits (with `git add` and `git commit`) as needed. You can use `git branch` to list all branches and `git checkout <branch-name>` to navigate between branches. You can `git push` your branch periodically and the commits will appear on your fork.
 
-3. Update your fork's `master` branch regularly. To do this see: [Useful git things](#useful-git-things) below.
+3. Update your fork's `master` branch regularly. See: [Updating your fork](#updating-your-fork) below.
 
-4. When you are ready to merge your code into master, rebase your branch ontop of the most recent version of master. To do this, make sure your master is up to date. Then `git checkout` to your branch and use `git rebase master`.
+4. When you are ready to merge your code into master, rebase your branch on top of the most recent version of master. To do this, make sure your master is up to date. Then `git checkout` to your branch and use `git rebase master`.
 
 5. Test your branch works as expected and it builds/all tests pass. Push your changes up to your fork with `git push`. If it's the first time pushing you need to set the remote branch but `git` should tell you the command to do it.
 
@@ -54,13 +54,16 @@ To do this, checkout your master branch and use `git pull upstream`
 
 ### Updating your local copy
 
-* Update your local fork with the main code often (and rebase). You can sync your branch with the upstream by:
+Having set up your repo, made some commits and pushed your branch to your own fork on GitHub, you now have a situation like this:
+
+
+
+* Update your local fork with the main code often. You can sync your branch with the upstream by:
     1. checking out to master using `git checkout master`
     2. get the latest changes with `git fetch upstream`
     3. apply the changes with `git merge upstream/master`
-As a shortcut, you can do `git pull upstream master`
 
-   ~~(NOTE: someone confirm this works, I think it's right but haven't done it myself yet).~~ Yep, it's correct :)
+As a shortcut, you can do `git pull upstream master`
 
 * If you have a branch that you originally branched off master and you want to get changes that people have merged into master, run `git rebase master`. Be aware that if other people have based off your branch, this will cause problems and generally isn't recommended (but there are ways to handle it safely).
 
