@@ -50,7 +50,15 @@ To do this, checkout your master branch and use `git pull upstream`
 
 ### Updating your local copy
 
-* Update your local fork with the main code often. You can sync your `master` with the upstream with:
+Having set up your repo, made some commits and pushed your branch to your own fork on GitHub, you now have a situation like this:
+
+<img src="https://raw.githubusercontent.com/margeobur/LetsWorkSomethingOut/master/images/start.png" width=100></img>
+
+Suppose someone merges in a PR on the base repo, adding one more commit:
+
+<img src="https://raw.githubusercontent.com/margeobur/LetsWorkSomethingOut/master/images/add%20a%20commit.png" width=100></img>
+
+Update your local fork with the main code often. You can sync your `master` with the upstream with:
 ```bash
 # go to master branch 
 git checkout master
@@ -64,8 +72,13 @@ git merge upstream/master
 # (optional) push up these changes to your fork on GitHub
 git push
 ```
+You can also use `git pull upstream master`, which is a shortcut for the `fetch` and `merge`. The result:
 
-You can also use `git pull upstream master`, which is a shortcut for the `fetch` and `merge`.
+<img src="https://raw.githubusercontent.com/margeobur/LetsWorkSomethingOut/master/images/pull.png" width=100></img>
+
+Now if you want to update your fork as it is on GitHub, simply `git push` on master:
+
+<img src="https://raw.githubusercontent.com/margeobur/LetsWorkSomethingOut/master/images/final.png" width=100></img>
 
 To update your branch so your commits are now on top of the latest master do
 ```bash
