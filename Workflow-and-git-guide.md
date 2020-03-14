@@ -87,8 +87,14 @@ git checkout <branch-name>
 
 # get changes from master onto branch
 git rebase master
+
+# push your newly-based branch to your fork
+git push -f
 ```
-Be aware that if other people have also worked from your branch, this will cause problems and generally isn't recommended (but there are ways to handle it safely).
+
+Be aware that if other people have also worked from your branch, this will cause problems and generally isn't recommended (but there are ways to handle it safely). The result of rebasing and pushing:
+
+<img src="https://raw.githubusercontent.com/margeobur/LetsWorkSomethingOut/master/images/rebase.png" height=280></img>
 
 ### Advanced Rebasing
 
