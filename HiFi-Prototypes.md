@@ -6,14 +6,14 @@ The process used to create these prototypes used the existing low fidelity mocku
 
 Here is a link to check out the design in action: https://xd.adobe.com/view/73e241af-22c2-4137-512c-2cca0e2e7c39-05d3/grid/?fbclid=IwAR0N3t5uIFROszISt4j4Tk800_qEcC01eUeQipbc9FCJUz50kvzIObBsbYE
 
-# Login screen
+### Login screen
 ![](https://i.imgur.com/DAL7SDZ.jpg)
 
-# Transactions screen
+### Transactions screen
 ![](https://i.imgur.com/ohPXr9t.jpg)
 
-# Confirming payment
+### Confirming payment
 ![](https://i.imgur.com/ccAn6F5.jpg)
 
-# Split transaction screen
+### Split transaction screen
 ![](https://i.imgur.com/DpJG19A.jpg)
