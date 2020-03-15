@@ -25,7 +25,7 @@ xhttp.onreadystatechange = function() { //return callback
 }
 xhttp.send(JSON.stringify({ "email": "hello@user.com", "response": { "name": "Tester" } })); 
 ```
-## Endpoints:
+## Account endpoints
 ### **/api/account/register:**
 
 **Purpose:** Sends a request for a new account to be created
@@ -58,10 +58,13 @@ xhttp.send(JSON.stringify({ "email": "hello@user.com", "response": { "name": "Te
 | success | bool | true if logged in sucessfully, false otherwise |
 | message (optional) | string | e.g. "Password incorrect" |
 
-### **/api/bill_data/list_bills:**
+## Bill endpoints
 
-**Purpose:** Requests the summaries of all bills belonging to this account.
+### **/api/bill_data/get_bills:**
 
+**Purpose:** Requests all bills belonging to this account.
+
+In the future, may be good to consider when the user has a lot of bills (such as returning only the most recent bills or only outstanding bills and giving them the ability to get more or search).
 
 **Send Parameters:**
 None
@@ -69,7 +72,7 @@ None
 **Return Parameters:**
 | Parameter Name | Format | Description
 | -------------- | ------ | ----------- |
-| bills | list of bill JSONs | every user bill summary in format shown below |
+| bills | list of bill JSONs | all bills the user has in format shown below |
 | message (optional) | string | error message if applicable (e.g. not signed in) |
 
 **Bill Summary format:**
@@ -77,35 +80,16 @@ None
 | -------------- | ------ | ----------- |
 | bill_id | integer | unique identifier for this bill |
 | timestamp | unix epoch timestamp | time of bill creation |
-| name | string | user-defined name of this bill (e.g. maccas run) |
+| title | string | user-defined name of this bill (e.g. maccas run) |
 | total | float | the value of the entire bill |
-| is_paid | bool | whether this entire bill is completely paid |
-
-
-### **/api/bill_data/get_bill:**
-
-**Purpose:** Requests details about a specific bill
-
-**Send Parameters:**
-| Parameter Name | Format | Description |
-| -------------- | ------ | ----------- |
-| bill_id | integer | unique identifier for this bill |
-
-**Return Parameters:**
-| Parameter Name | Format | Description
-| -------------- | ------ | ----------- |
-| bill_id | integer | unique identifier for this bill |
-| timestamp | unix epoch timestamp | time of bill creation |
-| message (optional) | string | error message if applicable (e.g. not signed in) |
-| name | string | user-defined name of this bill (e.g. maccas run) |
 | payments | list of payment JSONs | each individual payment that makes up this bill, format described below |
-| total | float | the value of the entire bill |
-| is_paid | bool | whether this entire bill is completely paid |
 
 **Individual Payment Format:**
 | Parameter Name | Format | Description
 | -------------- | ------ | ----------- |
-| name | string | name of the person owing/owed money |
+| payment_id | integer | unique identifier for this payment |
+| to | string | name of the person owed money 
+| from | string | name of the person owing money |
 | amount | float | value of the money this person owes |
 | is_paid | bool | whether this payment is complete |
 
@@ -116,16 +100,23 @@ None
 **Send Parameters:**
 | Parameter Name | Format | Description |
 | -------------- | ------ | ----------- |
-| name | string | user-defined name of this bill (e.g. maccas run) 
-| payments | list of payment JSONs | each individual payment that makes up this bill, format described above ||
+| title | string | user-defined name of this bill (e.g. maccas run) 
+| payer | string | name of the person who fronted the bill |
+| total | double | total amount of bill |
+| outstanding_payments | lists of outstanding_payments JSON (see below) | a (string, int) pair relating a person's name to the amount of money they owe |
+
+**Individual outstanding_payment Format:**
+| Parameter Name | Format | Description
+| -------------- | ------ | ----------- |
+| person | string | name of person |
+| amount | double | amount of money outstanding |
+ 
 
 **Return Parameters:**
 | Parameter Name | Format | Description
 | -------------- | ------ | ----------- |
 | success | bool | true if payment made, false otherwise |
 | message (optional) | string | error message if applicable (e.g. not signed in) |
-| bill_id | integer | unique identifier for this bill |
-| timestamp | unix epoch timestamp | time of bill creation |
 
 ### **/api/pay_exec/make_payment:**
 
@@ -134,8 +125,8 @@ None
 **Send Parameters:**
 | Parameter Name | Format | Description |
 | -------------- | ------ | ----------- |
-| bill_id | integer | unique identifier for this bill |
-| payee_name | string | name of payee who has paid their part of the bill |
+| payment_id | integer | unique identifier for this payment |
+| is_paid | boolean | value to set the payment to (paid or unpaid) |
 
 **Return Parameters:**
 | Parameter Name | Format | Description
