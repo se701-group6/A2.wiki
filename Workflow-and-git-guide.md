@@ -96,6 +96,8 @@ Be aware that if other people have also worked from your branch, this will cause
 
 <img src="https://raw.githubusercontent.com/margeobur/LetsWorkSomethingOut/master/images/rebase.png" height=280></img>
 
+### [Accessing other people's work](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work)
+
 ### Advanced Rebasing
 
 * An interactive rebase is very useful to clean up your code before pushing if you have bad commit messages or want to squash commits. Use `git rebase -i HEAD~<number-of-commits>`. For example, if I wanted to squash the last 2 commits I would use `git rebase -i HEAD~2`. Then you can follow the commands that appear on the terminal (feel free to ask for help if you get lost rebasing or Google can help).
