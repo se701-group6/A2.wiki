@@ -8,5 +8,6 @@ Welcome to the SPLiT wiki!
 * [Mockups](https://github.com/SOFTENG701G1/A1/wiki/Mockups)
 * [High Fidelity Prototypes](https://github.com/SOFTENG701G1/A1/wiki/HiFi-Prototypes)
 * [Workflow and git guide](https://github.com/SOFTENG701G1/A1/wiki/Workflow-and-git-guide)
+  * [Accessing other people's owrk](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work)
 * [Testing](https://github.com/SOFTENG701G1/A1/wiki/Testing)
 * [API Description](https://github.com/SOFTENG701G1/A1/wiki/API-Description)
