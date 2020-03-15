@@ -1,5 +1,5 @@
 
-| **_Date_** | **_Atendees_** | **_Agenda_** | **_Discussion_** |**_Actions_** |
+| **_Date_** | **_Attendees_** | **_Agenda_** | **_Discussion_** |**_Actions_** |
 |--------|-----|----------|-----------|------|
 |**06/03/2020**| **Full team** |- Identifying project overview <br>- Concept planning <br>- Work Delegation | **Ideas:** <br>- Money Splitter <br> - Budgeting app <br> - Broaden to travel app with photos and documenting <br> - Flextagram → linking things in the photo to stores to purchase |- Money splitter application chosen <br> -Team roles decided based on overall interests <br> - Initial Use cases|
 |**09/03/2020**| **Full team** |- Initial issues <br> - Technical stack <br>| Common language known to backend team. <br> Who should assign issues and how many users can self assign. | - CherryPy backend chosen<br> - React frontend <br> - Team leads chosen amongst teams<br> - Tasks set for documentation staff and product team|
