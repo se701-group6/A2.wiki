@@ -9,7 +9,7 @@ Once you have Postman downloaded and installed, you can get the latest collectio
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/4f3b814e50a9969156f1)
 
-You should now see this following in the Collections tab on the left side of the application,
+You should now see this following in the Collections tab on the left side of the application.
 
 ![image](https://user-images.githubusercontent.com/8885794/76722061-f6bc7780-67a6-11ea-9035-48b9fbf2ed2a.png)
  
