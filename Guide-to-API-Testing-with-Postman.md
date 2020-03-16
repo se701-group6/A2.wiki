@@ -3,6 +3,8 @@ Postman is a useful tool for API testing and development. It allows sending and 
 
 To get started with using Postman for developing/testing the Split API, download the application [here](https://www.postman.com/downloads/).
 
+## Initial Setup
+
 Once you have Postman downloaded and installed, you can get the latest collection of Split API tests from the button below.
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/4f3b814e50a9969156f1)
