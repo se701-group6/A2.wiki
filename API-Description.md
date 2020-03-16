@@ -9,7 +9,7 @@ For API development and testing, a collection of requests for Postman is availab
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/4f3b814e50a9969156f1)
 
-For more information on what Postman is and how to use it, click [here](https://www.postman.com/).
+For more information on what Postman is and how to use it with Split, click [here](https://github.com/SOFTENG701G1/A1/wiki/Guide-to-API-Testing-with-Postman).
 
 ## Example js API invocation:
 ```var xhttp = new XMLHttpRequest();   // new HttpRequest instance 
