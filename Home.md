@@ -2,7 +2,7 @@
 ![](https://i.imgur.com/qXONyae.jpg)
 
 ## Useful Links
-* [General info](https://github.com/SOFTENG701G1/A1/blob/master/README.md)
+* [Project info](https://github.com/SOFTENG701G1/A1/blob/master/README.md)
 * [Contributing guide](https://github.com/SOFTENG701G1/A1/blob/master/CONTRIBUTING.md)
 * [List of contributors](https://github.com/SOFTENG701G1/A1/wiki/List-of-contributors)
 * [Meeting minutes](https://github.com/SOFTENG701G1/A1/wiki/Meeting-Minutes)
