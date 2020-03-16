@@ -32,7 +32,7 @@ You are now good to start working on stuff! [Here is a simple guide to git if yo
 
 4. When you are ready to merge your code into master, rebase your branch on top of the most recent version of master so your commits are on top of the most recent version of the code. See: [Updating your fork](#updating-your-local-copy).
 
-5. Test your branch works as expected and it builds/all tests pass. Push your changes up to your fork with `git push`. If it's the first time pushing you need to set the remote branch but `git` should tell you the command to do it.
+5. Test your branch works as expected and it builds/all tests pass. Push your changes up to your fork with `git push`. If you rebased, you will need to do a force push `git push -f`. If it's the first time pushing you need to set the remote branch but `git` should tell you the command to do it.
 
 6. Open a pull request on GitHub from your branch to the `master` branch of `SOFTENG701/A1`. Make sure to put "fix #123" or "closes #123" in the description or a commit message so it automatically links and closes the issue. Your PR will automatically be labelled as Frontend or Backend, based on which folder you've made changes in.
 
