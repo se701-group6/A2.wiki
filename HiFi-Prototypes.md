@@ -17,3 +17,6 @@ Here is a link to check out the design in action: https://xd.adobe.com/view/73e2
 
 ### Split transaction screen
 ![](https://i.imgur.com/DpJG19A.jpg)
+
+Logo
+![](https://i.imgur.com/qXONyae.jpg)
