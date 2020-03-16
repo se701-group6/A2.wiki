@@ -109,7 +109,9 @@ Once you have created your data file, it is time to run  the collection.
 * Navigate to the **folder** which contains the tests you want to run. Here it is **Test Set 1 - Register and Login**
 * Set your **environment** to whichever one you have set up.
 * Load your **data file** by clicking the "Select File" button.
-* **Preview** the data you have loaded in. Ensure the values are correct and that the data file type is set correctly. ![image](https://user-images.githubusercontent.com/8885794/76727959-47899b80-67ba-11ea-8d01-6463e39a5364.png)
+* **Preview** the data you have loaded in. Ensure the values are correct and that the data file type is set correctly. 
+
+![image](https://user-images.githubusercontent.com/8885794/76727959-47899b80-67ba-11ea-8d01-6463e39a5364.png)
 * **(Optional)** If you want to be able to view the **response** for each request and not just the test results, tick the "Save responses" checkbox.
 * Click the **Run** button at the bottom of the window.
 
