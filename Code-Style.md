@@ -3,7 +3,7 @@ Coding practices outlined in [AirBnb’s JavaScript Style Guide](https://github.
 - [JavaScript Conventions](https://github.com/airbnb/javascript)
 - [React Conventions](https://github.com/airbnb/javascript/tree/master/react)
 
-Run `npm run lint` in the "split-webapp/split" directory to check whether your additions follow coding conventions.
+Use `npm run lint` in the "split-webapp/split" directory to check whether your additions follow coding conventions.
 
 ## Spacing/Indenting
 The rules set below should be followed; It provides better readability and uniformity across the code base.
