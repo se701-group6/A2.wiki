@@ -1,7 +1,7 @@
 # Frontend Development
 Coding practices outlined in [AirBnb’s JavaScript Style Guide](https://github.com/airbnb/javascript) will be followed with a few exceptions (listed below). A linter has been configured to warn or generate errors depending on the severity that the code misaligns with AirBnb’s guide. The indentation and spacing will be handled by an opinionated formatter (Prettier).
-- [JavaScript Conventions](https://github.com/airbnb/javascript)
-- [React Conventions](https://github.com/airbnb/javascript/tree/master/react)
+- [JavaScript Conventions](https://github.com/airbnb/javascript#airbnb-javascript-style-guide-)
+- [React Conventions](https://github.com/airbnb/javascript/tree/master/react#airbnb-reactjsx-style-guide)
 
 Use `npm run lint` in the "split-webapp/split" directory to check whether your additions follow coding conventions.
 
