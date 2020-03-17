@@ -1,4 +1,4 @@
-# Welcome to the SPLiT wiki!
+# Welcome to the Split wiki!
 ![](https://i.imgur.com/qXONyae.jpg)
 
 ## Useful Links
