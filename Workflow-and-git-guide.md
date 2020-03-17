@@ -105,7 +105,9 @@ When updating our local branches, we do a `rebase` and then `push`. The result:
 
 <img src="https://raw.githubusercontent.com/margeobur/LetsWorkSomethingOut/master/images/rebase.png" height=280></img>
 
-### [Accessing other people's work](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work)
+### Accessing other people's work
+[See here](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work)
+
 
 ### Advanced Rebasing
 
