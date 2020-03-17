@@ -1,14 +1,22 @@
 # Welcome to the Split wiki!
 ![Split Logo](https://i.imgur.com/qXONyae.jpg)
 
-## Useful Links
+## Processes / Admin
 * [Contributing guide](https://github.com/SOFTENG701G1/A1/blob/master/CONTRIBUTING.md)
+* [Issue Raising](https://github.com/SOFTENG701G1/A1/wiki/Issue-Raising)
 * [List of contributors](https://github.com/SOFTENG701G1/A1/wiki/List-of-contributors)
 * [Meeting minutes](https://github.com/SOFTENG701G1/A1/wiki/Meeting-Minutes)
+* [CI/CD](https://github.com/SOFTENG701G1/A1/wiki/CI-CD)
+
+## Design docs
+* [Mockups](https://github.com/SOFTENG701G1/A1/wiki/Mockups)
 * [High Fidelity Prototypes](https://github.com/SOFTENG701G1/A1/wiki/HiFi-Prototypes)
 
 ## Code docs
+* [Code style](https://github.com/SOFTENG701G1/A1/wiki/Code-Style)
 * [API Description](https://github.com/SOFTENG701G1/A1/wiki/API-Description)
+* [Front-end Testing](https://github.com/SOFTENG701G1/A1/wiki/Guide-to-Front-end-Testing)
+* [API Testing with Postman](https://github.com/SOFTENG701G1/A1/wiki/Guide-to-API-Testing-with-Postman)
 * [Workflow and git guide](https://github.com/SOFTENG701G1/A1/wiki/Workflow-and-git-guide)
   * [Accessing other people's work](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work)
 
