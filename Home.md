@@ -1,5 +1,5 @@
 # Welcome to the Split wiki!
-![](https://i.imgur.com/qXONyae.jpg)
+![Split Logo](https://i.imgur.com/qXONyae.jpg)
 
 ## Useful Links
 * [Contributing guide](https://github.com/SOFTENG701G1/A1/blob/master/CONTRIBUTING.md)
