@@ -34,6 +34,6 @@ If the UI doesn't flow as expected and there are no alternative decisions behind
 * Check for console errors that may appear as a result of new changes, or `console.log()` statements that were used for debugging (Make sure the debugging statements are cleared before pushing/merging code).  
 
 
-During **code reviews** or **quality assurance**, a reviewer/tester should check out the code/branch, using this [git workflow](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work) mentioned in the wiki. Follow the [visual inspection guidelines](https://github.com/SOFTENG701G1/A1/wiki/_new#testing-via-manual-visual-inspection) to see if the assignee missed something during their own testing.  
+During **code reviews** or **quality assurance**, a reviewer/tester should check out the code/branch, using this [git workflow](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work) mentioned in the wiki. Follow the [visual inspection guidelines](https://github.com/SOFTENG701G1/A1/wiki/Guide-to-Front-end-Testing#testing-via-manual-visual-inspection) to see if the assignee missed something during their own testing.  
 
 **Note:** CI/CD has been integrated to check whether a developer's responsibilities were enacted (This is **NOT** a substitute for manually enacting the responsibilities, but a supplementary step). This is to ensure that if the user forgot to test the code, it is automatically checked again before it can be merged.
