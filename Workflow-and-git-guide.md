@@ -53,7 +53,7 @@ To do this, checkout your master branch and use `git pull upstream`
 Update your local fork with the main code often. You can sync your `master` with the upstream with:
 
 ```bash
-# go to master branch 
+# go to master branch MAKE SURE YOU DON'T HAVE UNCOMMITTED CHANGES
 git checkout master
 
 # get the latest changes
