@@ -1,4 +1,4 @@
-# Guide to Front-end Testing
+# Front-end Testing
 The testing protocol for front-end as of yet is mostly manual.
 The following steps should be taken to ensure that the code is functional, with minimal bugs.
 ## Testing Protocols
