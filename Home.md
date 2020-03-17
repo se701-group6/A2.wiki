@@ -11,7 +11,6 @@
 ## Design docs
 * [Mockups](https://github.com/SOFTENG701G1/A1/wiki/Mockups)
 * [High Fidelity Prototypes](https://github.com/SOFTENG701G1/A1/wiki/HiFi-Prototypes)
-* [Splitting Multiple Bills Algorithm/Research](https://github.com/SOFTENG701G1/A1/wiki/Splitting-Multiple-Bills)
 
 ## Code docs
 * [Code style](https://github.com/SOFTENG701G1/A1/wiki/Code-Style)
@@ -20,4 +19,6 @@
 * [API Testing with Postman](https://github.com/SOFTENG701G1/A1/wiki/Guide-to-API-Testing-with-Postman)
 * [Workflow and git guide](https://github.com/SOFTENG701G1/A1/wiki/Workflow-and-git-guide)
   * [Accessing other people's work](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work)
+* [Splitting Multiple Bills Algorithm/Research](https://github.com/SOFTENG701G1/A1/wiki/Splitting-Multiple-Bills)
+
 
