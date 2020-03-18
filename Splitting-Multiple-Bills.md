@@ -101,7 +101,7 @@ What algorithm to use to determine minimum number of actions required to get the
 
 ## APPENDIX:
 
-### _C++ program to fin maximum cash flow among a set of persons_ 
+### _C++ program to find maximum cash flow among a set of persons_ 
 ```
 #include<iostream> 
 using namespace std; 
@@ -146,6 +146,8 @@ If amount[p] is positive, then i'th person will give amount[i]
 If amount[p] is negative, then i'th person will give -amount[i]
 ``` 
 
+
+### Utility functions used to find the amount each person involved in the transaction owes
 ```
 void minCashFlowRec(int amount[]) 
 { 
