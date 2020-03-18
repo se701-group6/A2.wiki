@@ -101,17 +101,16 @@ What algorithm to use to determine minimum number of actions required to get the
 
 ## APPENDIX:
 
-### _C++ program to find maximum cash flow among a set of persons_ 
-```
+## _C++ program to find maximum cash flow among a set of persons_ 
+```C
 #include<iostream> 
 using namespace std; 
-```
-### Number of persons (or vertices in the graph) 
-```
+# Number of persons (or vertices in the graph) 
+```C
 #define N 3 
 ```
 ### A utility function that returns index of minimum value in arr[] 
-```
+```C
 int getMin(int arr[]) 
 { 
 	int minInd = 0; 
@@ -122,7 +121,7 @@ int getMin(int arr[])
 } 
 ```
 ### A utility function that returns index of maximum value in arr[] 
-```
+```C
 int getMax(int arr[]) 
 { 
 	int maxInd = 0; 
@@ -133,7 +132,7 @@ int getMax(int arr[])
 } 
 ```
 ### A utility function to return minimum of 2 values 
-```
+```C
 int minOf2(int x, int y) 
 { 
 	return (x<y)? x: y; 
@@ -148,7 +147,7 @@ If amount[p] is negative, then i'th person will give -amount[i]
 
 
 ### Utility functions used to find the amount each person involved in the transaction owes
-```
+```C
 void minCashFlowRec(int amount[]) 
 { 
 	// Find the indexes of minimum and maximum values in amount[] 
@@ -182,7 +181,7 @@ void minCashFlowRec(int amount[])
 
 Given a set of persons as graph[] where graph[i][j] indicates the amount that person i needs to pay person j, this function finds and prints the minimum cash flow to settle all debts.
 
-``` 
+```C
 void minCashFlow(int graph[][N]) 
 { 
 	// Create an array amount[], initialize all value in it as 0. 
@@ -199,7 +198,7 @@ void minCashFlow(int graph[][N])
 } 
 ```
 ### Driver program to test above function 
-```
+```C
 int main() 
 { 
 	// graph[i][j] indicates the amount that person i needs to 
