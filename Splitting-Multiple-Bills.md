@@ -104,8 +104,9 @@ What algorithm to use to determine minimum number of actions required to get the
 ## _C++ program to find maximum cash flow among a set of persons_ 
 ```C
 #include<iostream> 
-using namespace std; 
-# Number of persons (or vertices in the graph) 
+using namespace std;
+```
+### Number of persons (or vertices in the graph) 
 ```C
 #define N 3 
 ```
