@@ -6,7 +6,7 @@ Coding practices outlined in [AirBnb’s JavaScript Style Guide](https://github.
 Use `npm run lint` in the "split-webapp/split" directory to check whether your additions follow coding conventions.
 
 ## Spacing/Indenting
-The rules set below should be followed; It provides better readability and uniformity across the code base.
+The rules set below should be followed; It provides better readability and uniformity across the codebase.
 - Soft tabs are 2 spaces:
 - Maximum print width is 80 characters; this provides better readability especially on smaller screens.
 
@@ -17,5 +17,11 @@ This formatting will be applied automatically when making a commit, either wise 
 ***
  
 # Backend Development
--
+Coding practices outlined in [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) will be followed.
+
+## Spacing/Indenting
+The rules set below should be followed; It provides better readability and uniformity across the codebase.
+- Use 4 spaces per indentation level.
+- Spaces are the preferred indentation method.
+- Tabs to be used solely to remain consistent with code that is already indented with tabs.
 
