@@ -15,10 +15,12 @@
 ## Code docs
 * [Code style](https://github.com/SOFTENG701G1/A1/wiki/Code-Style)
 * [API Description](https://github.com/SOFTENG701G1/A1/wiki/API-Description)
-* [Front-end Testing](https://github.com/SOFTENG701G1/A1/wiki/Guide-to-Front-end-Testing)
-* [API Testing with Postman](https://github.com/SOFTENG701G1/A1/wiki/Guide-to-API-Testing-with-Postman)
 * [Workflow and git guide](https://github.com/SOFTENG701G1/A1/wiki/Workflow-and-git-guide)
   * [Accessing other people's work](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work)
 * [Splitting Multiple Bills Algorithm/Research](https://github.com/SOFTENG701G1/A1/wiki/Splitting-Multiple-Bills)
+
+## Testing
+* [Front-end Testing](https://github.com/SOFTENG701G1/A1/wiki/Guide-to-Front-end-Testing)
+* [API Testing with Postman](https://github.com/SOFTENG701G1/A1/wiki/Guide-to-API-Testing-with-Postman)
 
 
