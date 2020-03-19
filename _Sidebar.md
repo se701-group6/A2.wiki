@@ -8,6 +8,7 @@
 **Design**
 * [Mockups](https://github.com/SOFTENG701G1/A1/wiki/Mockups)
 * [High Fidelity Prototypes](https://github.com/SOFTENG701G1/A1/wiki/HiFi-Prototypes)
+* [Future work](https://github.com/SOFTENG701G1/A1/wiki/Future-Work)
 
 **Code**
 * [Code style](https://github.com/SOFTENG701G1/A1/wiki/Code-Style)
