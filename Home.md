@@ -1,6 +1,8 @@
 # Welcome to the Split wiki!
 ![split logo](https://user-images.githubusercontent.com/8885794/77110524-91a8a080-6a8a-11ea-9ad0-950b17ac6c93.png)
 
+You may want to take a look at our ideas for possible [future work here](https://github.com/SOFTENG701G1/A1/wiki/Future-Work)
+
 
 ## Processes / Admin
 * [Contributing guide](https://github.com/SOFTENG701G1/A1/blob/master/CONTRIBUTING.md)
