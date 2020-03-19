@@ -15,6 +15,7 @@
 ## Code docs
 * [Code style](https://github.com/SOFTENG701G1/A1/wiki/Code-Style)
 * [API Description](https://github.com/SOFTENG701G1/A1/wiki/API-Description)
+* [Database Structure](https://github.com/SOFTENG701G1/A1/wiki/Database-Structure)
 * [Workflow and git guide](https://github.com/SOFTENG701G1/A1/wiki/Workflow-and-git-guide)
   * [Accessing other people's work](https://github.com/SOFTENG701G1/A1/wiki/Accessing-other-people's-work)
 * [Splitting Multiple Bills Algorithm/Research](https://github.com/SOFTENG701G1/A1/wiki/Splitting-Multiple-Bills)
