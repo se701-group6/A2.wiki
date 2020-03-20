@@ -15,6 +15,7 @@ You may want to take a look at our ideas for possible [future work here](https:/
 ## Design docs
 * [Mockups](https://github.com/SOFTENG701G1/A1/wiki/Mockups)
 * [High Fidelity Prototypes](https://github.com/SOFTENG701G1/A1/wiki/HiFi-Prototypes)
+* [Future work](https://github.com/SOFTENG701G1/A1/wiki/Future-Work)
 
 ## Code docs
 * [Code style](https://github.com/SOFTENG701G1/A1/wiki/Code-Style)
