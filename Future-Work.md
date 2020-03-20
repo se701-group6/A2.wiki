@@ -18,12 +18,12 @@ The app could allow users to send other users payments and the bill could appear
 ### Styling
 You are more the welcome to add any style Split as you see fit. For example, bills could be colour coded and appear green if they are fully paid, red if there is still a transaction outstanding.  
 
+### Deployment with retained user info
+
+Currently, the database is rewritten every time we deploy. This is because the database is part of the Docker image that gets deployed (stored as a file in the same directory as the server source). To get around this, we could use a remote DB (Amazon RDB would do) or put the SQLite DB file in a different file location, which can be on a separate EBS Volume (basically a virtual hard drive) that rolls over between deployments. The latter would be the easier option as it would require no changes to code.
+
 ## Nice to have
 * Front-end unit tests for things such as the validation in the create bill form
 * Prevent SQL injections
 * Searching through bills by title, payees, amount outstanding etc.
 * Filtering by bills e.g. fully paid bills, outstanding bills only, bills >$50 etc.
-
-### Deployment
-
-Currently, the database is rewritten every time we deploy. This is because the database is part of the Docker image that gets deployed (stored as a file in the same directory as the server source). To get around this, we could use a remote DB (Amazon RDB would do) or put the SQLite DB file in a different file location, which can be on a separate EBS Volume (basically a virtual hard drive) that rolls over between deployments. The latter would be the easier option as it would require no changes to code.
