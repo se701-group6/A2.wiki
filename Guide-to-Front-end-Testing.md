@@ -10,7 +10,7 @@ The following steps should be taken to ensure that the code is functional, with 
 * [Click here](https://github.com/SOFTENG701G1/A1#getting-started) for more details on how to run the web-app locally
 
 ### Developer's Responsibilities
-* Write **unit tests**, and use `npm run test` to check whether your unit tests pass against your written code.
+* Write **[unit tests]( https://create-react-app.dev/docs/running-tests/)**, and use `npm run test` to check whether your unit tests pass against your written code.
 * Use `npm run lint` to check and fix bad code practices that could introduce bugs. ([Click here](https://github.com/SOFTENG701G1/A1/wiki/Code-Style) for more information)
 * Use `npm run start` and check whether your code builds and is functional.  
 
