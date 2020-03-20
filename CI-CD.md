@@ -88,3 +88,5 @@ The act of deploying to ECS causes the task to be restarted based on the new def
 ### Drawbacks / Future Work
 
 Currently, **the database is rewritten every time we deploy**. This is because the database is part of the image (stored as a file in the same directory as the server source). To get around this, we could use a remote DB (Amazon RDB would do) or put the SQLite DB file in a different file location, which can be on a separate EBS Volume (basically a virtual hard drive) that rolls over between deployments. The latter would be the easier option as it would require no changes to code.
+
+**The public IP address of the running task changes every time we deploy** - substantial network configuration with AWS VPC might be needed to get around this
