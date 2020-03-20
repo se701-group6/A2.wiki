@@ -10,6 +10,7 @@ You may want to take a look at our ideas for possible [future work here](https:/
 * [List of contributors](https://github.com/SOFTENG701G1/A1/wiki/List-of-contributors)
 * [Meeting minutes](https://github.com/SOFTENG701G1/A1/wiki/Meeting-Minutes)
 * [CI/CD](https://github.com/SOFTENG701G1/A1/wiki/CI-CD)
+  * [Deployment](https://github.com/SOFTENG701G1/A1/wiki/CI-CD#deployment)
 
 ## Design docs
 * [Mockups](https://github.com/SOFTENG701G1/A1/wiki/Mockups)
