@@ -2,7 +2,6 @@ This page hopefully gives some ideas to the next group (or anyone) who wants to 
 
 ## Outstanding issues
 * [Add metadata to the web-app](https://github.com/SOFTENG701G1/A1/issues/110)
-* [npm warnings](https://github.com/SOFTENG701G1/A1/issues/115)
 * [Hash Passwords](https://github.com/SOFTENG701G1/A1/issues) //todo make an issue for this :)
 * [I'm not David Dollar](https://github.com/SOFTENG701G1/A1/issues) //todo make an issue for this :)
 
