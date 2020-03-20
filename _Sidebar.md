@@ -4,6 +4,7 @@
 * [List of contributors](https://github.com/SOFTENG701G1/A1/wiki/List-of-contributors)
 * [Meeting minutes](https://github.com/SOFTENG701G1/A1/wiki/Meeting-Minutes)
 * [CI/CD](https://github.com/SOFTENG701G1/A1/wiki/CI-CD)
+  * [Deployment](https://github.com/SOFTENG701G1/A1/wiki/CI-CD#deployment)
 
 **Design**
 * [Mockups](https://github.com/SOFTENG701G1/A1/wiki/Mockups)
