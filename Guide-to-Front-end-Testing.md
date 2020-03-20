@@ -4,8 +4,9 @@ The following steps should be taken to ensure that the code is functional, with 
 ## Testing Protocols
 
 ### **Important Notes**
-* `npm <...>` should be executed in the **"split-webapp/split"** directory.  
-* Run `npm i` first to install dependencies before executing other `npm` commands
+* `npm <...>` should be executed in the **"A1/split-webapp/split"** directory.  
+* **Run** `npm i` first to install dependencies before executing other `npm` commands
+* **Ensure** you have the back-end server running before `npm run start`. This can be done by navigating to **"A1/server/src"** and running `python3 main.py` on a terminal
 * [Click here](https://github.com/SOFTENG701G1/A1#running-the-app-locally) for more details on how to run the web-app locally
 
 ### Developer's Responsibilities
