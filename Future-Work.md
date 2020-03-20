@@ -22,6 +22,8 @@ You are more the welcome to add any style Split as you see fit. For example, bil
 
 Currently, the database is rewritten every time we deploy. This is because the database is part of the Docker image that gets deployed (stored as a file in the same directory as the server source). To get around this, we could use a remote DB (Amazon RDB would do) or put the SQLite DB file in a different file location, which can be on a separate EBS Volume (basically a virtual hard drive) that rolls over between deployments. The latter would be the easier option as it would require no changes to code.
 
+Marc Burgess can provide an IAM user for his personal AWS account that provides access to parts of the AWS Console necessary for contination.
+
 ## Nice to have
 * Front-end unit tests for things such as the validation in the create bill form
 * Prevent SQL injections
