@@ -13,11 +13,11 @@
 1. Fork the repo to your own GitHub account.
 2. Clone it onto your local working environment.
     ```
-    git clone https://github.com/[Your GitHub Username]/A1.git
+    git clone https://github.com/[Your GitHub Username]/A2.git
     ```
 3. Set the repo to track upstream to the main repo.
     ```
-    git remote add upstream https://github.com/SOFTENG701G1/A1.git
+    git remote add upstream https://github.com/se701-group6/A2.git
     ```
 4. You can use `git remote -v` to check the upstream has been added.
 
