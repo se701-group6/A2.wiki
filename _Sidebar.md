@@ -3,6 +3,7 @@
 * [Issue Raising](https://github.com/SOFTENG701G1/A1/wiki/Issue-Raising)
 * [List of contributors](https://github.com/SOFTENG701G1/A1/wiki/List-of-contributors)
 * [Meeting minutes](https://github.com/SOFTENG701G1/A1/wiki/Meeting-Minutes)
+* [Group 6 Meeting minutes](https://github.com/se701-group6/A2/wiki/Group-6-Meeting-Minutes)
 * [CI/CD](https://github.com/SOFTENG701G1/A1/wiki/CI-CD)
   * [Deployment](https://github.com/SOFTENG701G1/A1/wiki/CI-CD#deployment)
 
