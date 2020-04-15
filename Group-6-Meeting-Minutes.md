@@ -1,3 +1,3 @@
 | Date     | Attendees   | Agenda                              | Discussion                                                             | Outcome                                                           |
 |----------|-------------|-------------------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------|
-| 7 Apr 20 | All members | - Approach to project<br>- Planning | - Existing issues<br>- Documented future <br>work<br>- Work allocation | - Perform individual codebase inspections for faults/<br>issues<br> - Self-assign issues |
+| 7 Apr 20 | All members | - Approach to project<br>- Planning | - Existing issues<br>- Documented future <br>work<br>- Work allocation | - Perform individual codebase inspections for faults/issues<br> - Self-assign issues |
