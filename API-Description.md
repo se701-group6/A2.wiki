@@ -133,3 +133,17 @@ None
 | -------------- | ------ | ----------- |
 | success | bool | true if payment made, false otherwise |
 | message (optional) | string | error message if applicable (e.g. not signed in) |
+
+### **/api/bill_exec/del_bill:**
+
+**Purpose:** Deletes a bill from the database
+
+**Send Parameters:**
+| Parameter Name | Format | Description |
+| -------------- | ------ | ----------- |
+| bill_id | integer | unique identifier for the bill |
+
+**Return Parameters:**
+| Parameter Name | Format | Description
+| -------------- | ------ | ----------- |
+| message (optional) | string | error message if applicable (e.g. not signed in) |
