@@ -18,5 +18,13 @@ Here is a link to check out the design in action: https://xd.adobe.com/view/73e2
 ### Split transaction screen
 ![](https://i.imgur.com/DpJG19A.jpg)
 
+Updated designs:
+
+
+![image](https://user-images.githubusercontent.com/2609018/80058639-ef467600-857d-11ea-9eb4-56bc9ac5a41f.png)
+![image](https://user-images.githubusercontent.com/2609018/80058662-fcfbfb80-857d-11ea-90a5-82b062e2cfcb.png)
+![image](https://user-images.githubusercontent.com/2609018/80058675-05eccd00-857e-11ea-917d-891745a78830.png)
+
+
 ### Logo
 ![](https://i.imgur.com/qXONyae.jpg)
