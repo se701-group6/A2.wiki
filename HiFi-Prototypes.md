@@ -15,11 +15,10 @@ Here is a link to check out the design in action: https://xd.adobe.com/view/73e2
 ### Confirming payment
 ![](https://i.imgur.com/ccAn6F5.jpg)
 
-### Split transaction screen
+### Split transaction screen (old)
 ![](https://i.imgur.com/DpJG19A.jpg)
 
-Updated designs:
-
+### Split bill form (updated)
 
 ![image](https://user-images.githubusercontent.com/2609018/80058639-ef467600-857d-11ea-9eb4-56bc9ac5a41f.png)
 ![image](https://user-images.githubusercontent.com/2609018/80058662-fcfbfb80-857d-11ea-90a5-82b062e2cfcb.png)
