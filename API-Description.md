@@ -67,7 +67,16 @@ xhttp.send(JSON.stringify({ "email": "hello@user.com", "response": { "name": "Te
 In the future, may be good to consider when the user has a lot of bills (such as returning only the most recent bills or only outstanding bills and giving them the ability to get more or search).
 
 **Send Parameters:**
-None
+| Parameter Name | Format | Description
+| -------------- | ------ | ----------- |
+| sort_field| string | The field this is sorted by. It will be "name" to sort by name, "amount" for total bill cost, and "created time" to sort by the time |
+| sort_order | string | The sorting order, either "asc" for ascending or "desc" for descending |
+| is_paid | string | Filter by whether or not a bill has been paid. "paid", "unpaid", or "either" |
+| payer | string | Filter by the person/people who owe someone money |
+| payee | string | filter by the person who is owed money |
+| page_number| integer | The page number required |
+
+
 
 **Return Parameters:**
 | Parameter Name | Format | Description
