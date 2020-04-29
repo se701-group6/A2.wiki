@@ -83,6 +83,7 @@ In the future, may be good to consider when the user has a lot of bills (such as
 | -------------- | ------ | ----------- |
 | bills | list of bill JSONs | all bills the user has in format shown below |
 | message (optional) | string | error message if applicable (e.g. not signed in) |
+| num_of_bills | int| Number of bills that meet the criteria |
 
 **Bill Summary format:**
 | Parameter Name | Format | Description
