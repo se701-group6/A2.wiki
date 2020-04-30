@@ -58,6 +58,20 @@ xhttp.send(JSON.stringify({ "email": "hello@user.com", "response": { "name": "Te
 | success | bool | true if logged in sucessfully, false otherwise |
 | message (optional) | string | e.g. "Password incorrect" |
 
+### **/api/account/logout:**
+
+**Purpose:** Sends a request to log out of a specific user account
+
+**Send Parameters:**
+| Parameter Name | Format | Description |
+| -------------- | ------ | ----------- |
+
+**Return Parameters:**
+| Parameter Name | Format | Description
+| -------------- | ------ | ----------- |
+| success | bool | true if logged out sucessfully, false otherwise |
+| message (optional) | string | e.g. "Logout unsuccessful" |
+
 ## Bill endpoints
 
 ### **/api/bill_data/get_bills:**
