@@ -8,7 +8,8 @@ The database consists of three tables title "bills", "payments", and "users". On
 | Field | Description |
 | -------------- | ----------- |
 | username | name used for login |
-| password | password used for login, preferably hashed |
+| password_hash | password hashed and salted using scrypt with 1024 iterations, block size 8, and no parallelism |
+| password_salt | random bytes of salt for password hash |
 
 
 ### bills:
